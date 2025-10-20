@@ -1,0 +1,22 @@
+// Task 1: Create user profile array
+let userProfile = [
+    "Bob",                // User name
+    30,                   // Age
+    true,                 // Subscription status
+    "New York",           // Location
+    ["reading", "swimming"] // Hobbies (nested array)
+];
+
+console.log("Initial Profile:", userProfile);
+// Task 2: Access user name
+console.log("User Name:", userProfile[0]);
+
+// Access second hobby
+console.log("Second Hobby:", userProfile[4][1]);
+// Task 3: Update age
+userProfile[1] = 31;
+
+// Add a new hobby
+userProfile[4].push("coding");
+// Task 4: Log the updated profile
+console.log("Updated Profile:", userProfile);
